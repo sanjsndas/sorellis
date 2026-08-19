@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Disclaimer · The Sorellis Garden Almanac</title>
+  <meta name="description" content="Disclaimer for The Sorellis – general information, no professional advice, and our commitment to transparency." />
+  <!-- Google Fonts: organic serif + modern sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Domine:wght@400;500;600;700&family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600&display=swap" rel="stylesheet" />
+  <style>
+    /* ----- reset & base (same as main) ----- */
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      background: #f6f2eb;
+      color: #2d2a24;
+      font-family: 'Inter', sans-serif;
+      line-height: 1.6;
+      padding: 0 1.5rem;
+    }
+    a { color: #4f6b4b; text-decoration: none; transition: color 0.2s; }
+    a:hover { color: #2d4a2a; }
+    img { max-width: 100%; display: block; }
+    .container { max-width: 1280px; margin: 0 auto; padding: 0 1rem; }
+    h1, h2, h3, h4, .logo, .nav-title {
+      font-family: 'Domine', serif;
+      font-weight: 600;
+      letter-spacing: -0.01em;
+    }
+    .display-heading {
+      font-family: 'Domine', serif;
+      font-size: clamp(2.4rem, 6vw, 3.8rem);
+      font-weight: 700;
+      line-height: 1.1;
+      letter-spacing: -0.02em;
+    }
+    .section-title {
+      font-family: 'Domine', serif;
+      font-size: 2rem;
+      font-weight: 600;
+      border-bottom: 2px solid #d8d0c4;
+      padding-bottom: 0.5rem;
+      margin-bottom: 2rem;
+    }
+    .article-title { font-family: 'Domine', serif; font-size: 1.8rem; font-weight: 600; line-height: 1.2; }
+    .body-text { font-family: 'Inter', sans-serif; font-size: 1.05rem; color: #3a352e; }
+    .meta-text { font-family: 'Inter', sans-serif; font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.04em; color: #6f6a60; }
+    :root {
+      --primary: #4f6b4b;
+      --primary-dark: #2d4a2a;
+      --secondary: #b7a48b;
+      --accent: #c17a4b;
+      --bg-light: #f6f2eb;
+      --surface: #fefcf8;
+      --border-light: #e2dad0;
+      --text-main: #2d2a24;
+      --text-muted: #6f6a60;
+    }
+    /* ----- navigation (explorer bar) ----- */
+    .explorer-nav {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1.5rem 0 0.8rem;
+      border-bottom: 1px solid var(--border-light);
+      margin-bottom: 2.5rem;
+    }
+    .logo-block { display: flex; align-items: baseline; gap: 0.4rem; }
+    .logo-symbol { font-size: 2rem; font-weight: 300; color: var(--primary); }
+    .logo-name { font-family: 'Domine', serif; font-size: 1.7rem; font-weight: 700; letter-spacing: -0.02em; color: #2d2a24; }
+    .logo-tagline { font-size: 0.7rem; color: var(--text-muted); margin-left: 0.5rem; letter-spacing: 0.08em; display: none; }
+    @media (min-width: 720px) { .logo-tagline { display: inline-block; } }
+    .nav-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.2rem 1.8rem;
+      font-size: 0.9rem;
+      font-weight: 500;
+      align-items: center;
+    }
+    .nav-links a { color: var(--text-main); border-bottom: 2px solid transparent; padding-bottom: 0.3rem; }
+    .nav-links a:hover { border-bottom-color: var(--primary); color: var(--primary-dark); }
+    .search-icon { font-size: 1.2rem; opacity: 0.7; cursor: default; }
+    /* ----- disclaimer hero / content card ----- */
+    .disclaimer-hero {
+      background: var(--surface);
+      border-radius: 28px 28px 28px 4px;
+      padding: 2.5rem 3rem;
+      margin-bottom: 3rem;
+      border: 1px solid #ece6dd;
+      box-shadow: 0 8px 20px rgba(45,42,36,0.03);
+    }
+    .disclaimer-hero h1 { margin-bottom: 0.5rem; }
+    .disclaimer-hero .meta { margin-bottom: 1.2rem; }
+    .disclaimer-hero p { max-width: 720px; }
+    /* ----- policy sections (clean, spacious) ----- */
+    .policy-section {
+      background: var(--surface);
+      border-radius: 24px 4px 24px 4px;
+      padding: 2rem 2.5rem;
+      margin: 2rem 0;
+      border: 1px solid #ece6dd;
+    }
+    .policy-section h2 {
+      font-family: 'Domine', serif;
+      font-size: 1.8rem;
+      font-weight: 600;
+      margin-bottom: 0.75rem;
+    }
+    .policy-section h3 {
+      font-family: 'Domine', serif;
+      font-size: 1.3rem;
+      font-weight: 500;
+      margin: 1.2rem 0 0.4rem;
+    }
+    .policy-section ul, .policy-section ol { margin: 0.8rem 0 1.2rem 1.8rem; }
+    .policy-section li { margin-bottom: 0.3rem; }
+    .highlight-box {
+      background: #f0ece2;
+      padding: 1.2rem 1.8rem;
+      border-left: 6px solid var(--accent);
+      border-radius: 4px 20px 4px 20px;
+      margin: 1.5rem 0;
+    }
+    .policy-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 1.5rem 0;
+      background: #f5f0e9;
+      border-radius: 16px;
+      overflow: hidden;
+    }
+    .policy-table th, .policy-table td { padding: 0.7rem 1rem; border-bottom: 1px solid #ddd6cb; text-align: left; }
+    .policy-table th { background: #e3dcd0; font-weight: 600; }
+    /* ----- footer (same as main) ----- */
+    .footer-premium {
+      margin: 4rem 0 2rem;
+      padding: 2.5rem 0 1.5rem;
+      border-top: 2px solid #d8d0c4;
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr 1fr;
+      gap: 2rem;
+    }
+    .footer-premium .brand-foot .logo-name { font-size: 1.6rem; }
+    .footer-premium h4 { font-weight: 600; margin-bottom: 0.8rem; }
+    .footer-premium ul { list-style: none; }
+    .footer-premium ul li { margin-bottom: 0.4rem; font-size: 0.9rem; }
+    .footer-premium .legal-stack { display: flex; flex-wrap: wrap; gap: 1rem 2rem; margin-top: 1.5rem; font-size: 0.75rem; color: var(--text-muted); }
+    @media (max-width: 720px) { .footer-premium { grid-template-columns: 1fr 1fr; } }
+    @media (max-width: 540px) {
+      .explorer-nav { flex-direction: column; align-items: start; gap: 0.8rem; }
+      .nav-links { gap: 0.8rem; }
+      .disclaimer-hero { padding: 1.5rem; }
+      .policy-section { padding: 1.5rem; }
+    }
+    .button-outline {
+      display: inline-block;
+      border: 1px solid var(--primary);
+      padding: 0.4rem 1.4rem;
+      border-radius: 40px;
+      font-weight: 500;
+      font-size: 0.85rem;
+      color: var(--primary);
+      transition: 0.2s;
+    }
+    .button-outline:hover { background: var(--primary); color: white; }
+    .breadcrumb { font-size: 0.8rem; color: var(--text-muted); margin-bottom: 1rem; }
+  </style>
+</head>
+<body>
+<div class="container">
+
+  <!-- navigation explorer (identical to main) -->
+  <nav class="explorer-nav">
+    <div class="logo-block">
+      <span class="logo-symbol">⬡</span>
+      <span class="logo-name">Sorellis Amberstem Courtyard</span>
+      <span class="logo-tagline">·</span>
+    </div>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="terms.html">Terms Of Privacy</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="cookies.html">Cookies Policy</a> 
+      <a href="disclaimer.html">Disclaimer</a>
+      <a href="categories.html">Categories</a>
+      <span class="search-icon">⌕</span>
+    </div>
+  </nav>
+
+  <!-- breadcrumb -->
+  <div class="breadcrumb">🌿 <a href="index.html">The Sorellis</a> / Disclaimer</div>
+
+  <!-- disclaimer hero -->
+  <div class="disclaimer-hero">
+    <span class="meta-text">last updated · 18 August 2026</span>
+    <h1 class="display-heading">Disclaimer</h1>
+    <p class="body-text" style="font-size:1.1rem; margin-top:0.5rem;">
+      The Sorellis (Amberstem Courtyard) provides general information for educational and entertainment purposes. 
+      Always consult a qualified professional for specific advice.
+    </p>
+    <p style="margin-top:1.2rem;"><a href="#summary" class="button-outline">Jump to summary ↓</a></p>
+  </div>
+
+  <!-- policy content: full disclaimer -->
+  <div class="policy-section" id="summary">
+    <h2>1. General information only</h2>
+    <p class="body-text">The content on The Sorellis is for informational and educational purposes only. It is not intended to be a substitute for professional advice, whether medical, legal, financial, or horticultural. Always seek the advice of a qualified professional with any questions you may have regarding a specific matter.</p>
+    <div class="highlight-box">
+      <strong>🌱 In brief:</strong> Our articles, guides, and almanac entries are crafted with care, but they are not a replacement for expert consultation. We encourage you to use your own judgment and verify information.
+    </div>
+  </div>
+
+  <div class="policy-section">
+    <h2>2. No professional relationship</h2>
+    <p class="body-text">Your use of this website does not create a professional-client relationship between you and The Sorellis, its authors, or contributors. The information provided is offered “as is” without any representations or warranties, express or implied.</p>
+  </div>
+
+  <div class="policy-section">
+    <h2>3. Accuracy & completeness</h2>
+    <p class="body-text">We strive to ensure that the information published is accurate and up-to-date. However, we make no guarantees about the completeness, reliability, or currentness of the content. Gardening, like nature, is subject to change — conditions vary by region, climate, and season.</p>
+    <ul>
+      <li>Botanical and cultivation advice is based on general best practices.</li>
+      <li>Historical and cultural references are provided in good faith.</li>
+      <li>We encourage readers to cross-reference with local extension services or experts.</li>
+    </ul>
+  </div>
+
+  <div class="policy-section">
+    <h2>4. External links</h2>
+    <p class="body-text">The Sorellis may contain links to external websites for your convenience. We do not endorse or assume responsibility for the content, privacy practices, or accuracy of any third-party sites. Visiting external links is at your own risk.</p>
+  </div>
+
+  <div class="policy-section">
+    <h2>5. Affiliate & advertising disclosure</h2>
+    <p class="body-text">Some links on this site may be affiliate links. If you purchase a product through these links, we may earn a small commission at no extra cost to you. This helps support the almanac. We only recommend products or services we genuinely believe in. Sponsored content will always be clearly marked.</p>
+    <table class="policy-table">
+      <tr><th>Disclosure type</th><th>How we handle it</th></tr>
+      <tr><td>Affiliate links</td><td>Clearly noted where applicable; we maintain editorial independence.</td></tr>
+      <tr><td>Sponsored posts</td><td>Labeled with “Sponsored” or “Partner Content” at the top.</td></tr>
+      <tr><td>Product reviews</td><td>Based on honest assessment; we do not accept payment for positive reviews.</td></tr>
+    </table>
+  </div>
+
+  <div class="policy-section">
+    <h2>6. No guarantee of results</h2>
+    <p class="body-text">Any advice, tips, or techniques shared on The Sorellis are provided for inspiration and learning. We cannot guarantee specific results — gardening success depends on many factors, including soil, weather, and care. Your results may vary.</p>
+  </div>
+
+  <div class="policy-section">
+    <h2>7. Limitation of liability</h2>
+    <p class="body-text">To the fullest extent permitted by law, The Sorellis and its contributors shall not be liable for any direct, indirect, incidental, or consequential damages arising from the use of, or reliance on, the information provided on this website. This includes, but is not limited to, crop failure, plant loss, or personal injury.</p>
+  </div>
+
+  <div class="policy-section">
+    <h2>8. Intellectual property</h2>
+    <p class="body-text">All original content — including text, photographs, illustrations, and design — is the property of The Sorellis unless otherwise noted. You may share excerpts with attribution, but reproduction or commercial use without permission is prohibited. We respect the intellectual property of others and expect the same in return.</p>
+  </div>
+
+  <div class="policy-section">
+    <h2>9. Changes to this disclaimer</h2>
+    <p class="body-text">We reserve the right to update or change this disclaimer at any time. Any changes will be posted on this page with an updated revision date. Your continued use of the site constitutes acceptance of the current disclaimer.</p>
+    <p class="meta-text" style="margin-top:0.8rem;">Last reviewed: 18 August 2026</p>
+  </div>
+
+  <div class="policy-section">
+    <h2>10. Contact us</h2>
+    <p class="body-text">If you have any questions about this disclaimer, please reach out:</p>
+    <ul>
+      <li><strong>Email:</strong> <a href="mailto:info@sorellis.garden">info@sorellis.garden</a></li>
+      <li><strong>Mail:</strong> The Sorellis, Amberstem Courtyard, 42 Garden Lane, London, UK</li>
+    </ul>
+  </div>
+
+  <!-- related / extra note (garden themed) -->
+  <div style="background: #e9e3d9; border-radius: 40px 4px 40px 4px; padding: 1.5rem 2rem; margin: 2.5rem 0; border:1px solid #d5cdc0;">
+    <p style="font-family:'Domine',serif; font-size:1.2rem; font-weight:500;">🌿 Read with curiosity, act with care</p>
+    <p class="body-text">We hope our content inspires you to dig deeper. Always cross-check with local experts and trusted sources — the garden rewards attention and humility.</p>
+  </div>
+
+  <!-- footer premium (identical) -->
+  <footer class="footer-premium">
+    <div class="brand-foot">
+      <div class="logo-block" style="margin-bottom:0.3rem;"><span class="logo-symbol">⬡</span><span class="logo-name" style="font-size:1.6rem;">The Sorellis</span></div>
+      <p style="color:#4d4840; max-width:280px; font-size:0.9rem;">A living archive of seasonal wisdom, botanical craft, and the quiet intelligence of gardens. Since 2024.</p>
+      <div class="legal-stack">
+        <a href="privacy.html">Privacy</a> <a href="terms.html">Terms</a> <a href="cookies.html">Cookies</a> <a href="disclaimer.html">Disclaimer</a> <a href="#">Editorial</a>
+      </div>
+    </div>
+    <div><h4>Explore</h4><ul><li>Almanac</li><li>Essays</li><li>Field notes</li><li>Cultivars</li><li>Library</li></ul></div>
+    <div><h4>Resources</h4><ul><li>Soil guide</li><li>Seed calendar</li><li>Compost toolkit</li><li>Pollinator list</li></ul></div>
+    <div><h4>About</h4><ul><li>Authors</li><li>Contact</li><li>FAQ</li><li>Sitemap</li></ul></div>
+  </footer>
+  <div style="border-top:1px solid #d8d0c4; padding:1rem 0; font-size:0.75rem; color:var(--text-muted); display:flex; justify-content:space-between; flex-wrap:wrap;">
+    <span>© 2026 The Sorellis · amberstem courtyard</span>
+    <span>🌿 crafted with soil and ink</span>
+  </div>
+</div>
+</body>
+</html>

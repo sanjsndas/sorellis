@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy · The Sorellis Garden Almanac</title>
+  <meta name="description" content="Privacy policy for The Sorellis – how we handle your data with care and transparency." />
+  <!-- Google Fonts: organic serif + modern sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Domine:wght@400;500;600;700&family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600&display=swap" rel="stylesheet" />
+  <style>
+    /* ----- reset & base (same as main) ----- */
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      background: #f6f2eb;
+      color: #2d2a24;
+      font-family: 'Inter', sans-serif;
+      line-height: 1.6;
+      padding: 0 1.5rem;
+    }
+    a { color: #4f6b4b; text-decoration: none; transition: color 0.2s; }
+    a:hover { color: #2d4a2a; }
+    img { max-width: 100%; display: block; }
+    .container { max-width: 1280px; margin: 0 auto; padding: 0 1rem; }
+    h1, h2, h3, h4, .logo, .nav-title {
+      font-family: 'Domine', serif;
+      font-weight: 600;
+      letter-spacing: -0.01em;
+    }
+    .display-heading {
+      font-family: 'Domine', serif;
+      font-size: clamp(2.4rem, 6vw, 3.8rem);
+      font-weight: 700;
+      line-height: 1.1;
+      letter-spacing: -0.02em;
+    }
+    .section-title {
+      font-family: 'Domine', serif;
+      font-size: 2rem;
+      font-weight: 600;
+      border-bottom: 2px solid #d8d0c4;
+      padding-bottom: 0.5rem;
+      margin-bottom: 2rem;
+    }
+    .article-title { font-family: 'Domine', serif; font-size: 1.8rem; font-weight: 600; line-height: 1.2; }
+    .body-text { font-family: 'Inter', sans-serif; font-size: 1.05rem; color: #3a352e; }
+    .meta-text { font-family: 'Inter', sans-serif; font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.04em; color: #6f6a60; }
+    :root {
+      --primary: #4f6b4b;
+      --primary-dark: #2d4a2a;
+      --secondary: #b7a48b;
+      --accent: #c17a4b;
+      --bg-light: #f6f2eb;
+      --surface: #fefcf8;
+      --border-light: #e2dad0;
+      --text-main: #2d2a24;
+      --text-muted: #6f6a60;
+    }
+    /* ----- navigation (explorer bar) ----- */
+    .explorer-nav {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1.5rem 0 0.8rem;
+      border-bottom: 1px solid var(--border-light);
+      margin-bottom: 2.5rem;
+    }
+    .logo-block { display: flex; align-items: baseline; gap: 0.4rem; }
+    .logo-symbol { font-size: 2rem; font-weight: 300; color: var(--primary); }
+    .logo-name { font-family: 'Domine', serif; font-size: 1.7rem; font-weight: 700; letter-spacing: -0.02em; color: #2d2a24; }
+    .logo-tagline { font-size: 0.7rem; color: var(--text-muted); margin-left: 0.5rem; letter-spacing: 0.08em; display: none; }
+    @media (min-width: 720px) { .logo-tagline { display: inline-block; } }
+    .nav-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.2rem 1.8rem;
+      font-size: 0.9rem;
+      font-weight: 500;
+      align-items: center;
+    }
+    .nav-links a { color: var(--text-main); border-bottom: 2px solid transparent; padding-bottom: 0.3rem; }
+    .nav-links a:hover { border-bottom-color: var(--primary); color: var(--primary-dark); }
+    .search-icon { font-size: 1.2rem; opacity: 0.7; cursor: default; }
+    /* ----- privacy hero / content card ----- */
+    .privacy-hero {
+      background: var(--surface);
+      border-radius: 28px 28px 28px 4px;
+      padding: 2.5rem 3rem;
+      margin-bottom: 3rem;
+      border: 1px solid #ece6dd;
+      box-shadow: 0 8px 20px rgba(45,42,36,0.03);
+    }
+    .privacy-hero h1 { margin-bottom: 0.5rem; }
+    .privacy-hero .meta { margin-bottom: 1.2rem; }
+    .privacy-hero p { max-width: 720px; }
+    /* ----- policy sections (clean, spacious) ----- */
+    .policy-section {
+      background: var(--surface);
+      border-radius: 24px 4px 24px 4px;
+      padding: 2rem 2.5rem;
+      margin: 2rem 0;
+      border: 1px solid #ece6dd;
+    }
+    .policy-section h2 {
+      font-family: 'Domine', serif;
+      font-size: 1.8rem;
+      font-weight: 600;
+      margin-bottom: 0.75rem;
+    }
+    .policy-section h3 {
+      font-family: 'Domine', serif;
+      font-size: 1.3rem;
+      font-weight: 500;
+      margin: 1.2rem 0 0.4rem;
+    }
+    .policy-section ul, .policy-section ol { margin: 0.8rem 0 1.2rem 1.8rem; }
+    .policy-section li { margin-bottom: 0.3rem; }
+    .highlight-box {
+      background: #f0ece2;
+      padding: 1.2rem 1.8rem;
+      border-left: 6px solid var(--accent);
+      border-radius: 4px 20px 4px 20px;
+      margin: 1.5rem 0;
+    }
+    .policy-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 1.5rem 0;
+      background: #f5f0e9;
+      border-radius: 16px;
+      overflow: hidden;
+    }
+    .policy-table th, .policy-table td { padding: 0.7rem 1rem; border-bottom: 1px solid #ddd6cb; text-align: left; }
+    .policy-table th { background: #e3dcd0; font-weight: 600; }
+    /* ----- footer (same as main) ----- */
+    .footer-premium {
+      margin: 4rem 0 2rem;
+      padding: 2.5rem 0 1.5rem;
+      border-top: 2px solid #d8d0c4;
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr 1fr;
+      gap: 2rem;
+    }
+    .footer-premium .brand-foot .logo-name { font-size: 1.6rem; }
+    .footer-premium h4 { font-weight: 600; margin-bottom: 0.8rem; }
+    .footer-premium ul { list-style: none; }
+    .footer-premium ul li { margin-bottom: 0.4rem; font-size: 0.9rem; }
+    .footer-premium .legal-stack { display: flex; flex-wrap: wrap; gap: 1rem 2rem; margin-top: 1.5rem; font-size: 0.75rem; color: var(--text-muted); }
+    @media (max-width: 720px) { .footer-premium { grid-template-columns: 1fr 1fr; } }
+    @media (max-width: 540px) {
+      .explorer-nav { flex-direction: column; align-items: start; gap: 0.8rem; }
+      .nav-links { gap: 0.8rem; }
+      .privacy-hero { padding: 1.5rem; }
+      .policy-section { padding: 1.5rem; }
+    }
+    .button-outline {
+      display: inline-block;
+      border: 1px solid var(--primary);
+      padding: 0.4rem 1.4rem;
+      border-radius: 40px;
+      font-weight: 500;
+      font-size: 0.85rem;
+      color: var(--primary);
+      transition: 0.2s;
+    }
+    .button-outline:hover { background: var(--primary); color: white; }
+    .breadcrumb { font-size: 0.8rem; color: var(--text-muted); margin-bottom: 1rem; }
+  </style>
+</head>
+<body>
+<div class="container">
+
+  <!-- navigation explorer (identical to main) -->
+  <nav class="explorer-nav">
+    <div class="logo-block">
+      <span class="logo-symbol">⬡</span>
+      <span class="logo-name">Sorellis Amberstem Courtyard</span>
+      <span class="logo-tagline">·</span>
+    </div>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="terms.html">Terms Of Privacy</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="cookies.html">Cookies Policy</a> 
+      <a href="disclaimer.html">Disclaimer</a>
+      <a href="categories.html">Categories</a>
+      <span class="search-icon">⌕</span>
+    </div>
+  </nav>
+
+  <!-- breadcrumb -->
+  <div class="breadcrumb">🌿 <a href="index.html">The Sorellis</a> / Privacy Policy</div>
+
+  <!-- privacy hero -->
+  <div class="privacy-hero">
+    <span class="meta-text">last updated · 18 August 2026</span>
+    <h1 class="display-heading">Privacy Policy</h1>
+    <p class="body-text" style="font-size:1.1rem; margin-top:0.5rem;">
+      The Sorellis (Amberstem Courtyard) is committed to protecting your privacy. 
+      This policy explains what data we collect, how we use it, and your rights.
+    </p>
+    <p style="margin-top:1.2rem;"><a href="#summary" class="button-outline">Jump to summary ↓</a></p>
+  </div>
+
+  <!-- policy content: full privacy policy -->
+  <div class="policy-section" id="summary">
+    <h2>1. Summary of our approach</h2>
+    <p class="body-text">We collect minimal data to improve your experience and to communicate with you if you choose to subscribe. We never sell or rent your personal information. Our garden is digital, but our ethics are rooted in the same care we give the soil.</p>
+    <div class="highlight-box">
+      <strong>🌱 In brief:</strong> We use analytics to understand which articles are read, a newsletter service for updates, and cookies only for essential functionality. You can opt out at any time.
+    </div>
+  </div>
+
+  <div class="policy-section">
+    <h2>2. Information we collect</h2>
+    <h3>a) Personal data you give us</h3>
+    <ul>
+      <li><strong>Email address</strong> – if you subscribe to our newsletter or almanac updates.</li>
+      <li><strong>Name</strong> – optional, if you provide it.</li>
+      <li><strong>Messages</strong> – if you contact us via the contact form.</li>
+    </ul>
+    <h3>b) Data we collect automatically</h3>
+    <ul>
+      <li><strong>Usage data</strong> – pages visited, time spent, referring site (via privacy‑friendly analytics).</li>
+      <li><strong>Device & browser info</strong> – to ensure the site displays correctly.</li>
+      <li><strong>IP address</strong> – anonymised (we use a service that masks the last octet).</li>
+    </ul>
+    <h3>c) Cookies</h3>
+    <p class="body-text">We use essential cookies for session management and preferences. We do not use tracking cookies for advertising. See our <a href="cookies.html">Cookies Policy</a> for details.</p>
+  </div>
+
+  <div class="policy-section">
+    <h2>3. How we use your data</h2>
+    <ul>
+      <li><strong>Newsletter</strong> – to send you seasonal almanac updates, new essays, and occasional garden notes. You can unsubscribe at any time.</li>
+      <li><strong>Site improvement</strong> – aggregate analytics help us understand what topics resonate.</li>
+      <li><strong>Respond to inquiries</strong> – if you reach out via the contact form.</li>
+      <li><strong>Legal compliance</strong> – if required by law.</li>
+    </ul>
+    <p class="body-text" style="margin-top:0.8rem;">We do not use your data for automated decision-making or profiling.</p>
+  </div>
+
+  <div class="policy-section">
+    <h2>4. Data sharing & third parties</h2>
+    <p class="body-text">We share your data only with trusted service providers that help us run the site:</p>
+    <table class="policy-table">
+      <tr><th>Service</th><th>Purpose</th><th>Data shared</th></tr>
+      <tr><td>Email newsletter platform</td><td>Sending updates</td><td>Email address, name (if provided)</td></tr>
+      <tr><td>Analytics (privacy‑friendly)</td><td>Aggregate statistics</td><td>Anonymised IP, page views</td></tr>
+      <tr><td>Web hosting</td><td>Site delivery</td><td>Server logs (retained briefly)</td></tr>
+    </table>
+    <p class="body-text" style="margin-top:0.8rem;">We do not sell or rent your data to advertisers or third parties.</p>
+  </div>
+
+  <div class="policy-section">
+    <h2>5. Data retention</h2>
+    <ul>
+      <li><strong>Newsletter subscribers</strong> – we retain your email until you unsubscribe.</li>
+      <li><strong>Analytics data</strong> – retained in aggregated form for 14 months.</li>
+      <li><strong>Contact messages</strong> – kept for up to 2 years for reference.</li>
+    </ul>
+    <p class="body-text">You can request deletion of your data at any time (see Section 7).</p>
+  </div>
+
+  <div class="policy-section">
+    <h2>6. Your rights</h2>
+    <p class="body-text">Under applicable data protection law, you have the right to:</p>
+    <ul>
+      <li><strong>Access</strong> – request a copy of the data we hold about you.</li>
+      <li><strong>Rectification</strong> – correct inaccurate data.</li>
+      <li><strong>Erasure</strong> – ask us to delete your data (subject to legal obligations).</li>
+      <li><strong>Restriction</strong> – limit how we use your data.</li>
+      <li><strong>Object</strong> – to processing for direct marketing.</li>
+      <li><strong>Portability</strong> – receive your data in a structured format.</li>
+    </ul>
+    <p class="body-text">To exercise these rights, contact us at <a href="mailto:privacy@sorellis.garden">privacy@sorellis.garden</a>.</p>
+  </div>
+
+  <div class="policy-section">
+    <h2>7. Security</h2>
+    <p class="body-text">We implement appropriate technical and organisational measures to protect your data. Our site uses HTTPS, and we regularly update our software. However, no method of transmission over the internet is 100% secure.</p>
+  </div>
+
+  <div class="policy-section">
+    <h2>8. Children's privacy</h2>
+    <p class="body-text">The Sorellis is not directed at children under 13. We do not knowingly collect personal information from minors. If we become aware of such data, we will delete it promptly.</p>
+  </div>
+
+  <div class="policy-section">
+    <h2>9. Changes to this policy</h2>
+    <p class="body-text">We may update this policy from time to time. The latest version will always be published on this page. If we make significant changes, we will notify you via the newsletter or a site notice.</p>
+    <p class="meta-text" style="margin-top:0.8rem;">Last reviewed: 18 August 2026</p>
+  </div>
+
+  <div class="policy-section">
+    <h2>10. Contact us</h2>
+    <p class="body-text">If you have any questions about this privacy policy, please reach out:</p>
+    <ul>
+      <li><strong>Email:</strong> <a href="mailto:privacy@sorellis.garden">privacy@sorellis.garden</a></li>
+      <li><strong>Mail:</strong> The Sorellis, Amberstem Courtyard, 42 Garden Lane, London, UK</li>
+    </ul>
+    <p class="body-text" style="margin-top:0.8rem;">You also have the right to lodge a complaint with your local data protection authority.</p>
+  </div>
+
+  <!-- related / extra note (garden themed) -->
+  <div style="background: #e9e3d9; border-radius: 40px 4px 40px 4px; padding: 1.5rem 2rem; margin: 2.5rem 0; border:1px solid #d5cdc0;">
+    <p style="font-family:'Domine',serif; font-size:1.2rem; font-weight:500;">🌿 Transparency grows trust</p>
+    <p class="body-text">Just as we tend the soil with care, we tend your data with respect. If you ever have questions, we’re here.</p>
+  </div>
+
+  <!-- footer premium (identical) -->
+  <footer class="footer-premium">
+    <div class="brand-foot">
+      <div class="logo-block" style="margin-bottom:0.3rem;"><span class="logo-symbol">⬡</span><span class="logo-name" style="font-size:1.6rem;">The Sorellis</span></div>
+      <p style="color:#4d4840; max-width:280px; font-size:0.9rem;">A living archive of seasonal wisdom, botanical craft, and the quiet intelligence of gardens. Since 2024.</p>
+      <div class="legal-stack">
+        <a href="privacy.html">Privacy</a> <a href="terms.html">Terms</a> <a href="cookies.html">Cookies</a> <a href="disclaimer.html">Disclaimer</a> <a href="#">Editorial</a>
+      </div>
+    </div>
+    <div><h4>Explore</h4><ul><li>Almanac</li><li>Essays</li><li>Field notes</li><li>Cultivars</li><li>Library</li></ul></div>
+    <div><h4>Resources</h4><ul><li>Soil guide</li><li>Seed calendar</li><li>Compost toolkit</li><li>Pollinator list</li></ul></div>
+    <div><h4>About</h4><ul><li>Authors</li><li>Contact</li><li>FAQ</li><li>Sitemap</li></ul></div>
+  </footer>
+  <div style="border-top:1px solid #d8d0c4; padding:1rem 0; font-size:0.75rem; color:var(--text-muted); display:flex; justify-content:space-between; flex-wrap:wrap;">
+    <span>© 2026 The Sorellis · amberstem courtyard</span>
+    <span>🌿 crafted with soil and ink</span>
+  </div>
+</div>
+</body>
+</html>
